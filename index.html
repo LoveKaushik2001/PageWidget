@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+    }
+
+    .container {
+      display: flex;
+      height: 100vh;
+    }
+
+    .left {
+      width: 0%;
+      padding: 20px;
+      background-color: #f3f3f3;
+    }
+
+    .right {
+      width: 100%;
+      padding: 20px;
+      background-color: #f2f5f7;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="left">
+      <h2>Hello, this is my main webpage..................</h2>
+      <p>You can configure your widget here.</p>
+    </div>
+    <div class="right">
+  <iframe src="https://nexus-dev-widget.ex2india.dev?widgetType=page_widget&uuid=c51dd90b-5a84-48fb-8629-30b92d2de631&agentEmail=arana@ex2india.com&campaignCode=exprp" id="custom-iframe-c51dd90b-5a84-48fb-8629-30b92d2de631" width="100%" height="500" frameborder="0" style="border-radius:12px;"></iframe><script>
+    const params = new URLSearchParams(window.location.search);
+    const iframe = document.getElementById("custom-iframe-c51dd90b-5a84-48fb-8629-30b92d2de631");
+    const widgetParams = new URLSearchParams({
+      address: params.get("address") || "",
+      city: params.get("city") || "",
+      state: params.get("state") || "",
+      zipCode: params.get("zipCode") || "",
+      serviceIds: params.get("serviceIds") || "",
+      selectedServiceIds: params.get("selectedServiceIds") || "",
+      propertyTypeId: params.get("propertyTypeId") || ""
+    });
+    const separator = "https://nexus-dev-widget.ex2india.dev?widgetType=page_widget&uuid=c51dd90b-5a84-48fb-8629-30b92d2de631&agentEmail=arana@ex2india.com&campaignCode=exprp".includes("?") ? "&" : "?";
+    iframe.src = "https://nexus-dev-widget.ex2india.dev?widgetType=page_widget&uuid=c51dd90b-5a84-48fb-8629-30b92d2de631&agentEmail=arana@ex2india.com&campaignCode=exprp" + separator + widgetParams.toString();
+  </script>
+  </div>
+  </div>
+</body>
+
+</html>
